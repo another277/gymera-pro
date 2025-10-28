@@ -1,37 +1,23 @@
 # GYMERA-Pro
 
 #### 介绍
-个人前端作品集官网
+我的前端作品集官网（简洁说明，保留核心信息）
 
 #### 软件架构
-软件架构说明
-
+软件架构说明（可补充具体技术栈，如：基于 Vite + React/Vue 开发，使用 Tailwind CSS 样式框架等）
 
 #### 安装教程
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
+1. 克隆仓库：`git clone https://github.com/another277/gymera-pro.git`
+2. 安装依赖：`npm install`
+3. 本地运行：`npm run dev`
 
 #### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
+1. 开发环境：执行 `npm run dev` 启动本地热更新服务器
+2. 打包部署：执行 `npm run build` 生成生产环境文件（`dist` 文件夹）
+3. 在线访问：[GitHub Pages 链接]（后续部署后补充）
 
 #### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+1. Fork 本仓库
+2. 新建 Feat_xxx 分支
+3. 提交代码
+4. 新建 Pull Request
