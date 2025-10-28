@@ -1,8 +1,6 @@
 # 依赖包（必须排除，体积大）
 node_modules/
 
-# 打包产物（dist是vite打包后的文件夹，无需上传）
-dist/
 
 # Vercel部署缓存（.vercel是平台生成的，无需上传）
 .vercel/
